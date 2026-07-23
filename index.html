@@ -1,69 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+
+    <title>Krisha Dangol | Portfolio</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 </head>
+
 <body>
 
-<header>
-    <div class="nav-bar">
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </div>
-</header>
+    <!-- ================= NAVIGATION ================= -->
 
-<section id="home" class="hero">
-    <h1>Hello, I'm Your Name</h1>
-    <p>IT Student | Future Software Developer</p>
-</section>
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">Krisha Dangol</h2>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home" class="home">
+
+        <div class="home-text">
+
+            <h1>Krisha Dangol</h1>
+
+            <h2>IT Student <span>|</span></h2>
+
+            <p>
+                Hi! I'm Krisha, an IT student passionate about Web
+                Development and Technology. I enjoy building responsive
+                websites, solving programming problems, and continuously
+                learning new skills to become a professional software
+                developer.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#projects" class="btn">View Projects</a>
+
+                <a href="#contact" class="btn">Contact Me</a>
+
+            </div>
+
+        </div>
+
+        <div class="home-image">
+
+            <img src="images/profile.jpg" alt="Profile">
+
+        </div>
+
+    </section>
+    <!-- ================= ABOUT ================= -->
 
 <section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am an IT student with a strong interest in software development, web technologies, and problem-solving. I enjoy learning new technologies, building practical projects, and continuously improving my technical and teamwork skills. My goal is to develop innovative and user-friendly solutions while growing as an IT professional.
-    </p>
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+
+        <p>
+
+            I am currently pursuing a Bachelor's Degree in Information
+            Technology with a strong interest in Web Development,
+            Programming, and UI/UX Design. I enjoy learning modern
+            technologies and applying them through personal and academic
+            projects.
+
+            <br><br>
+
+            I am always eager to improve my technical and communication
+            skills while exploring new opportunities to grow as a
+            software developer.
+
+        </p>
+
+    </div>
+
+    <div class="about-info">
+
+        <div class="info-box">
+
+            <h4>Location</h4>
+
+            <p>Kathmandu, Nepal</p>
+
+        </div>
+
+        <div class="info-box">
+
+            <h4>Education</h4>
+
+            <p>BSc (Hons) Computing</p>
+
+        </div>
+
+        <div class="info-box">
+
+            <h4>College</h4>
+
+            <p>Islington College</p>
+
+        </div>
+
+        <div class="info-box">
+
+            <h4>Interests</h4>
+
+            <p>
+
+                Web Development<br>
+                Software Development<br>
+                UI/UX Design<br>
+                Digital Marketing<br>
+                Data Science (Learning)
+
+            </p>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- ================= SKILLS ================= -->
 
 <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-        <div>HTML</div>
-        <div>CSS</div>
-        <div>JavaScript</div>
-        <div>Python</div>
-        <div>Java</div>
-        <div>GitHub</div>
+
+    <h2 class="section-title">Skills</h2>
+
+    <!-- Programming Languages -->
+
+    <h3 class="skill-heading">Programming Languages</h3>
+
+    <div class="skills-row">
+
+        <div class="skill-card">HTML</div>
+
+        <div class="skill-card">CSS</div>
+
+        <div class="skill-card">JavaScript</div>
+
+        <div class="skill-card">Java</div>
+
+        <div class="skill-card">Python</div>
+
     </div>
+
+    <!-- Development Tools -->
+
+    <h3 class="skill-heading">Development Tools</h3>
+
+    <div class="skills-row">
+
+        <div class="skill-card">VS Code</div>
+
+        <div class="skill-card">Git</div>
+
+        <div class="skill-card">GitHub</div>
+
+    </div>
+
+    <!-- Design Tools -->
+
+    <h3 class="skill-heading">Design Tools</h3>
+
+    <div class="skills-row">
+
+        <div class="skill-card">Canva</div>
+
+        <div class="skill-card">Figma</div>
+
+    </div>
+
+</section>
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+
+            <h3>AI Subscription Management System</h3>
+
+            <p>
+                Desktop application developed using Java Swing to manage
+                AI subscription plans with Object-Oriented Programming concepts.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>MedStore Wholesale System</h3>
+
+            <p>
+                Inventory management system developed using Python to
+                manage medicine stock, billing, invoice generation,
+                and inventory updates.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+                Personal portfolio website created using HTML and CSS
+                to showcase my skills, education, and projects.
+            </p>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section id="projects"> 
-    <h2>Projects</h2>
-
-    <div class="card">
-        <h3>Student Management System</h3>
-        <p>A Java application for managing student records.</p>
-    </div>
-
-    <div class="card">
-        <h3>Personal Portfolio</h3>
-        <p>A responsive website created using HTML and CSS.</p>
-    </div>
-
-</section>
+<!-- ================= CONTACT ================= -->
 
 <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: yourname@email.com</p>
-    <p>Phone: +977-98XXXXXXXX</p>
+
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact-info">
+
+        <h3>Email : krishadangol1010@gmail.com</h3>
+
+        <h3>Phone : +977 9702454518</h3>
+
+        <h3>Location : Kathmandu, Lalitpur</h3>
+
+    </div>
+
 </section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+
+        © 2026 Krisha Dangol | Designed & Developed by Krisha Dangol
+
+    </p>
+
+</footer>
 
 </body>
 </html>
